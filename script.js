@@ -17,9 +17,11 @@ function divide(a, b) {
     return a / b;
 }
 
+
 let firstNumber = 2;
 let operator = '+';
 let secondNumber = 5;
+
 
 function operate(a, op, b) {
     if(op === '+') return add(a, b);
